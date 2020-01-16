@@ -2,7 +2,6 @@
 ### Improvements/Fixes:  
 1. Create an issue in the project at hand.  
 2. Create a new branch.  
-`git branch issue-<n>`  
 `git checkout issue-<n>`  
 3. Make your changes.  
 4. Add your changes.  
